@@ -45,9 +45,9 @@ Machine unlearning is an emerging field in AI that explores how machine learning
 
 | Project | Description |
 |-------------| ------------- |
-| [Cypriot-LLM](https://github.com/pedroandreou/Cypriot-LLM) | Large Language Model for Cypriot dialect |
-| [Spartan-Warrior-Desktop-App](https://github.com/pedroandreou/Spartan-Warrior-Desktop-App) | Desktop application featuring Spartan warrior theme |
-| [Spartan-Warrior-Android-Game](https://github.com/pedroandreou/Spartan-Warrior-Android-Game) | Android game based on Spartan warrior concept |
+| [Cypriot-LLM](https://github.com/pedroandreou/cypriot-llm) | Large Language Model for Cypriot dialect |
+| [Spartan-Warrior-Desktop-App](https://github.com/pedroandreou/spartan-warrior-desktop-app) | Desktop application featuring Spartan warrior theme |
+| [Spartan-Warrior-Android-Game](https://github.com/pedroandreou/spartan-warrior-android-game) | Android game based on Spartan warrior concept |
 
 </details>
 
