@@ -1,62 +1,34 @@
-# CV at a glance 🧐
+<a href="https://petros-andreou.com/"><img src="assets/banner.svg" width="100%" alt="Petros Andreou. Research: machine unlearning. PhD candidate, Loughborough University. petros-andreou.com"></a>
 
-## Current Position
-- 🎓 Second year PhD candidate at [Loughborough University](https://www.lboro.ac.uk/) funded by [Darktrace](https://www.darktrace.com/) and in collaboration with [Alan Turing Institute](https://www.turing.ac.uk/) focusing on Machine Unlearning
+<p><a href="https://github.com/pedroandreou/supreme-unlearning"><img src="assets/card-supreme.svg" width="33.33%" alt="SUPREME. Research framework. WIPE-OUT 2, ECML PKDD 2026."></a><a href="https://github.com/pedroandreou/codeborough"><img src="assets/card-codeborough.svg" width="33.33%" alt="Codeborough. Civic assistant. NVIDIA hackathon award."></a><a href="https://github.com/pedroandreou/cypriot-llm"><img src="assets/card-cypriot.svg" width="33.33%" alt="Cypriot BERT. Language model. On Hugging Face."></a></p>
 
-## Pre-PhD Experience
-- 🤖 Had a graduated job as a Generative AI/Prompt Engineer at [NOLEJ](https://www.nolej.io/)
-- 🎯 Completed 8 diverse internships:
-  
-  **AI & NLP Focus**
-  - 🧠 NLP Data Scientist & Engineer at [MantisNLP](https://mantisnlp.com/) - AI Consultancy
-  - 📚 NLP Data Scientist at [The Cyprus Institute](https://www.cyi.ac.cy/) - Research Institution
-  - 🎓 NLP Engineer at [teachFlows](https://www.teachflows.com/) - EdTech AI Platform
-  
-  **Industry & Engineering**
-  - ⚙️ ML Engineer at [Hyperion Systems Engineering Group](https://www.hyperionsystems.net/) - Process Manufacturing
-  - 💻 DevOps Engineer at [HF Markets](https://www.hfmarkets.co.uk/) - Global Trading Platform
-  
-  **Business & Analytics**
-  - 📊 Data Analyst at [KPMG](https://kpmg.com/cy/en/home.html) - Professional Services
+I am a PhD candidate in Artificial Intelligence at [Loughborough University](https://www.lboro.ac.uk/), sponsored by [Darktrace](https://www.darktrace.com/) and working with [The Alan Turing Institute](https://www.turing.ac.uk/). I study machine unlearning: methods for removing the influence of selected training data from AI models without training them again from scratch. The goal is to make that removal reliable and verifiable.
 
-<p align="left">
-  <a href="mailto:p.andreou2@lboro.ac.uk">
-    <img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Outlook"/>
-  </a>
-  <a href="https://www.linkedin.com/in/yourusername">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-<!--   <a href="https://scholar.google.com/citations?user=yourid">
-    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar"/>
-  </a> -->
-</p>
+### Publications
 
-# 🔄 Machine Unlearning
+**SUPREME: A Multi-GPU Framework for Reproducible Image Unlearning Method Evaluation**<br>
+Petros Andreou, Jamie Lanyon, Axel Finke, Georgina Cosma<br>
+WIPE-OUT 2, ECML PKDD 2026 · [arXiv:2606.00380](https://arxiv.org/abs/2606.00380) · [Code](https://github.com/pedroandreou/supreme-unlearning) · [Results](https://pedroandreou.github.io/supreme-unlearning-page/results/)
 
-Machine unlearning is an emerging field in AI that explores how machine learning models can selectively forget specific training data while maintaining their overall performance. This capability is crucial for privacy-preserving AI, addressing data removal requests, and ensuring model adaptability without the computational burden of complete retraining.
+**On the importance of multiple training seeds for evaluating machine unlearning**<br>
+Jamie Lanyon, Axel Finke, Petros Andreou, Georgina Cosma<br>
+WIPE-OUT 2, ECML PKDD 2026 · [arXiv:2510.26714](https://arxiv.org/abs/2510.26714)
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/1c51bb99-bdbd-4ad1-9aea-2eb243a311f5" alt="Machine Unlearning Process" width="500"/>
-</div>
+### Projects
 
-<details>
-  <summary><b>🏺 &nbsp;Greek-related Projects</b></summary>
-  <br/>
+**[SUPREME](https://github.com/pedroandreou/supreme-unlearning)**<br>
+Multi-GPU framework for reproducible evaluation of image unlearning, with independent seeds for training, unlearning and evaluation. Available on [PyPI](https://pypi.org/project/supreme-unlearning/).
 
-| Project | Description |
-|-------------| ------------- |
-| [Cypriot-LLM](https://github.com/pedroandreou/cypriot-llm) | Large Language Model for Cypriot dialect |
-| [Spartan-Warrior-Desktop-App](https://github.com/pedroandreou/spartan-warrior-desktop-app) | Desktop application featuring Spartan warrior theme |
-| [Spartan-Warrior-Android-Game](https://github.com/pedroandreou/spartan-warrior-android-game) | Android game based on Spartan warrior concept |
+**[Codeborough](https://github.com/pedroandreou/codeborough)**<br>
+A private, on-device, voice-first civic concierge for London. Best Implementation of Nemotron at NVIDIA Hack for Impact, London, June 2026, and selected for the UK Government's Open-Source AI Builder Pack.
 
-</details>
+**[Cypriot BERT](https://github.com/pedroandreou/cypriot-llm)**<br>
+A BERT language model for Cypriot Greek. The model is on [Hugging Face](https://huggingface.co/petros/bert-base-cypriot-uncased-v1).
+
+### Experience
+
+Generative AI/NLP Engineer at NOLEJ. Earlier internships in NLP, machine learning, DevOps and data analysis at MantisNLP, TeachFlows, The Cyprus Institute, Hyperion Systems Engineering Group, HF Markets and KPMG.
 
 ---
-<!--- Profile Views counter --->
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=pedroandreou">
-  <img align="center" src="https://komarev.com/ghpvc/?username=pedroandreou" />
-  </a>
-</p>
 
----
+[petros-andreou.com](https://petros-andreou.com/) · [Google Scholar](https://scholar.google.co.uk/citations?user=SRF0OKQAAAAJ&hl=en) · [arXiv](https://arxiv.org/search/?searchtype=author&query=Andreou%2C+Petros) · [LinkedIn](https://www.linkedin.com/in/petrosandreou80/)
